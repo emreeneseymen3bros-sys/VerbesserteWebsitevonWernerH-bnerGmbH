@@ -1,0 +1,1338 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hübner CNC - Vollautomatisierte Herstellung komplexer Werkstücke. Ihr Experte für CNC-Fräsen, Metallveredelung und Oberflächenbehandlung in Lüneburg.">
+    <meta name="keywords" content="CNC-Fräsen, Metallveredelung, Oberflächenbehandlung, Lüneburg, Zerspanung, Produktion">
+    <title>Hübner CNC | Fräsen & Metallveredelung</title>
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Werner Hübner GmbH",
+      "image": "",
+      "@id": "",
+      "url": "https://www.hubner-cnc.de",
+      "telephone": "04131 24749-0",
+      "email": "info@huebner-cnc.de",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "...",
+        "addressLocality": "Lüneburg",
+        "postalCode": "21339",
+        "addressCountry": "DE"
+      } 
+    }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <style>
+/* ---
+   Global Variables & Reset
+   --- */
+:root {
+    /* Color Palette */
+    --clr-white: #ffffff;
+    --clr-light-gray: #f8f9fa;
+    --clr-medium-gray: #e9ecef;
+    --clr-dark-gray: #6c757d;
+    --clr-charcoal: #343a40;
+    --clr-black: #1a1a1a;
+    
+    --clr-blue: #0056b3;
+    --clr-primary: var(--clr-charcoal);
+    --clr-accent: var(--clr-dark-gray);
+    --clr-bg: var(--clr-white);
+    --clr-text: var(--clr-charcoal);
+    --clr-border: var(--clr-medium-gray);
+
+    /* Typography */
+    --ff-primary: 'Inter', sans-serif;
+    --fw-light: 300;
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* Base Font Size/Line Height */
+    --fs-base: 1rem;
+    --lh-base: 1.6;
+
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 2rem;
+    --space-lg: 4rem;
+    --space-xl: 6rem;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease-in-out;
+    --transition-medium: 0.3s ease-in-out;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--ff-primary);
+    background-color: var(--clr-bg);
+    color: var(--clr-text);
+    line-height: var(--lh-base);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color var(--transition-fast);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---
+   Typography 
+   --- */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: var(--fw-semibold);
+    line-height: 1.2;
+    margin-bottom: var(--space-sm);
+    color: var(--clr-black);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: var(--fw-light);
+    margin-bottom: var(--space-md);
+}
+
+.section-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: var(--space-lg);
+    position: relative;
+    padding-bottom: var(--space-xs);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background-color: var(--clr-accent);
+}
+
+p {
+    margin-bottom: var(--space-sm);
+    color: var(--clr-dark-gray);
+}
+
+/* ---
+   Layout & Utility
+   --- */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-sm);
+}
+
+.section-padding {
+    padding: var(--space-xl) 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.justify-content-between {
+    justify-content: space-between;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+/* ---
+   Buttons
+   --- */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    font-weight: var(--fw-medium);
+    border-radius: 4px;
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all var(--transition-medium);
+}
+
+.btn-primary {
+    background-color: var(--clr-primary);
+    color: var(--clr-white);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--clr-white);
+    color: var(--clr-primary);
+    border-color: var(--clr-primary);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--clr-primary);
+    border-color: var(--clr-primary);
+}
+
+.btn-outline:hover, .btn-outline:focus {
+    background-color: var(--clr-primary);
+    color: var(--clr-white);
+}
+
+/* ---
+   Header & Navigation
+   --- */
+.header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: var(--clr-white);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.top-bar {
+    background-color: var(--clr-light-gray);
+    padding: 0.5rem 0;
+    font-size: 0.85rem;
+    border-bottom: 1px solid var(--clr-border);
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-links a {
+    margin-right: 1.5rem;
+    color: var(--clr-dark-gray);
+}
+
+.top-links a:hover {
+    color: var(--clr-primary);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem var(--space-sm);
+    height: 80px;
+}
+
+.logo a {
+    font-size: 1.8rem;
+    font-weight: var(--fw-bold);
+    color: var(--clr-primary);
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.logo span {
+    font-size: 0.65rem;
+    font-weight: var(--fw-regular);
+    color: var(--clr-blue);
+    margin-top: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-weight: var(--fw-medium);
+    font-size: 0.95rem;
+    position: relative;
+    padding-bottom: 5px;
+    color: var(--clr-blue);
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--clr-blue);
+    transition: width var(--transition-medium);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-icons a svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--clr-primary);
+    transition: fill var(--transition-fast);
+}
+
+.nav-icons a:hover svg {
+    fill: var(--clr-accent);
+}
+
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mobile-menu-btn span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--clr-primary);
+    transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+/* ---
+   Hero Section 
+   --- */
+.hero {
+    background-color: var(--clr-white);
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-lg);
+}
+
+.hero-subtitle {
+    max-width: 800px;
+    margin: 0 auto var(--space-md);
+    font-size: 1.1rem;
+    color: var(--clr-dark-gray);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--clr-white);
+        flex-direction: column;
+        align-items: center;
+        padding: var(--space-md) 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        gap: 1.5rem;
+    }
+    
+    .nav-links.show {
+        display: flex;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+}
+
+/* ---
+   Timeline / Steps Grid (Produktion) 
+   --- */
+.steps-layout {
+    position: relative;
+    max-width: 1000px;
+    margin: var(--space-xl) auto;
+}
+
+/* The vertical line */
+.steps-layout::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background-color: var(--clr-medium-gray);
+    transform: translateX(-50%);
+}
+
+.step-item {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 50%;
+    position: relative;
+    margin-bottom: var(--space-md);
+    width: 100%;
+}
+
+.step-item.right {
+    justify-content: flex-start;
+    padding-right: 0;
+    padding-left: 50%;
+}
+
+.step-number {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+    background-color: var(--clr-light-gray);
+    border: 2px solid var(--clr-medium-gray);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--fw-bold);
+    color: var(--clr-dark-gray);
+    z-index: 2;
+}
+
+.step-content {
+    background-color: var(--clr-white);
+    padding: var(--space-md);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    width: 90%;
+    position: relative;
+}
+
+.step-item.left .step-content {
+    margin-right: 40px;
+}
+
+.step-item.right .step-content {
+    margin-left: 40px;
+}
+
+.step-content h4 {
+    color: var(--clr-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.step-content p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .steps-layout::before {
+        left: 30px;
+    }
+    
+    .step-item, .step-item.right {
+        justify-content: flex-start;
+        padding-left: 80px;
+        padding-right: 0;
+    }
+    
+    .step-number {
+        left: 30px;
+    }
+    
+    .step-item.left .step-content,
+    .step-item.right .step-content {
+        margin: 0;
+        width: 100%;
+    }
+}
+
+/* ---
+   Benefits List (Karriere)
+   --- */
+.benefits-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.benefit-item {
+    display: flex;
+    gap: var(--space-sm);
+    background-color: var(--clr-white);
+    padding: var(--space-md);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.benefit-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--clr-medium-gray);
+    color: var(--clr-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.benefit-text strong {
+    display: block;
+    margin-bottom: var(--space-xs);
+    color: var(--clr-primary);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+.benefit-text p {
+    font-size: 0.95rem;
+    margin-bottom: 4px; /* Tighter spacing for multiple paragraphs */
+}
+
+/* Helper Utils */
+.w-max { width: max-content; }
+.d-flex { display: flex; }
+.justify-content-center { justify-content: center; }
+
+/* ---
+   Utility Classes 
+   --- */
+.uppercase { text-transform: uppercase; }
+.text-white { color: var(--clr-white); }
+.text-dark { color: var(--clr-charcoal); }
+.text-light-gray { color: var(--clr-light-gray); }
+.bg-light { background-color: var(--clr-light-gray); }
+.bg-dark { background-color: var(--clr-charcoal); }
+.max-w-900 { max-width: 900px; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.inline-block { display: inline-block; }
+
+.mt-xs { margin-top: var(--space-xs); }
+.mt-sm { margin-top: var(--space-sm); }
+.mt-md { margin-top: var(--space-md); }
+.mt-lg { margin-top: var(--space-lg); }
+.mt-xl { margin-top: var(--space-xl); }
+
+.mb-xs { margin-bottom: var(--space-xs); }
+.mb-sm { margin-bottom: var(--space-sm); }
+.mb-md { margin-bottom: var(--space-md); }
+.mb-lg { margin-bottom: var(--space-lg); }
+.mb-xl { margin-bottom: var(--space-xl); }
+
+/* ---
+   Specific Sections Data
+   --- */
+
+/* Split Layout */
+.split-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-lg);
+    align-items: flex-start;
+}
+
+.image-gallery {
+    flex: 1;
+    min-width: 300px;
+}
+
+.main-image {
+    margin-bottom: var(--space-sm);
+}
+
+.thumbnails {
+    display: flex;
+    justify-content: space-between;
+}
+
+.content-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.border-bottom-title {
+    font-size: 1.5rem;
+    position: relative;
+    padding-bottom: var(--space-xs);
+    margin-bottom: var(--space-sm);
+}
+
+.border-bottom-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--clr-medium-gray);
+}
+
+/* Custom Lists */
+.custom-list {
+    margin-left: 1.2rem;
+}
+
+.custom-list li {
+    position: relative;
+    margin-bottom: 0.5rem;
+    color: var(--clr-dark-gray);
+}
+
+.custom-list.light-bullets li {
+    color: var(--clr-light-gray);
+}
+
+.custom-list li::before {
+    content: '•';
+    position: absolute;
+    left: -1.2rem;
+    font-weight: bold;
+}
+
+.dark-bullets li::before {
+    color: var(--clr-charcoal);
+}
+
+.light-bullets li::before {
+    color: var(--clr-light-gray);
+}
+
+.block-list li {
+    background-color: transparent;
+    padding-left: 0;
+}
+
+/* Grids */
+.features-grid, .methods-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-lg);
+}
+
+.feature-card h4, .method-card h4 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-xs);
+    font-size: 1rem;
+    font-weight: var(--fw-bold);
+}
+
+.feature-card .icon, .method-card .icon {
+    font-size: 1.3rem;
+    font-weight: normal;
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+    .text-center-sm {
+        text-align: center;
+    }
+}
+
+/* ---
+   Stats Grid (Unternehmen) 
+   --- */
+.stats-grid {
+    display: flex;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: var(--fw-bold);
+    color: var(--clr-primary);
+    line-height: 1.1;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: var(--clr-dark-gray);
+    text-transform: uppercase;
+    font-weight: var(--fw-medium);
+}
+
+/* ---
+   Contact Section & Form
+   --- */
+.contact-person-card {
+    border: 1px solid var(--clr-medium-gray);
+}
+
+.shadow-sm { box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075); }
+.bg-white { background-color: var(--clr-white); }
+.rounded { border-radius: 8px; }
+.p-md { padding: var(--space-md); }
+.gap-md { gap: var(--space-md); }
+.gap-sm { gap: var(--space-sm); }
+.text-primary { color: var(--clr-primary); }
+.flex-wrap { flex-wrap: wrap; }
+.flex-1 { flex: 1; min-width: 250px; }
+
+.custom-form .form-group {
+    margin-bottom: 1.2rem;
+}
+
+.custom-form label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: var(--fw-medium);
+    font-size: 0.9rem;
+}
+
+.custom-form input[type="text"],
+.custom-form input[type="email"],
+.custom-form input[type="tel"],
+.custom-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--clr-medium-gray);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color var(--transition-fast);
+}
+
+.custom-form input:focus,
+.custom-form textarea:focus {
+    outline: none;
+    border-color: var(--clr-primary);
+}
+
+.custom-form .checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.custom-form .checkbox-group input {
+    margin-top: 0.3rem;
+}
+
+.custom-form .checkbox-group label {
+    font-weight: var(--fw-regular);
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+    .responsive-flex {
+        flex-direction: column;
+    }
+}
+
+/* ---
+   Footer 
+   --- */
+.footer {
+    border-top: 5px solid var(--clr-primary); /* Accent line */
+}
+
+.pt-xl { padding-top: var(--space-xl); }
+.pb-md { padding-bottom: var(--space-md); }
+.pt-sm { padding-top: var(--space-sm); }
+
+.footer-grid {
+    gap: var(--space-xl);
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-links li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+    color: var(--clr-light-gray);
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    color: var(--clr-white);
+    text-decoration: underline;
+}
+
+.border-top-gray {
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+</style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-links">
+                    <a href="#">News</a>
+                    <a href="#">Impressum</a>
+                    <a href="#">Datenschutz</a>
+                    <a href="#">AGB</a>
+                </div>
+                <div class="top-contact">
+                    <a href="tel:+494131247490">+49 4131 - 247 49 - 0</a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar container">
+            <div class="logo">
+                <a href="#home">Hübner<span>CNC-Drehen · Fräsen · Feinblech</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Startseite</a></li>
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#produktion">Produktion</a></li>
+                <li><a href="#unternehmen">Unternehmen</a></li>
+                <li><a href="#karriere">Karriere</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" aria-label="Search"><svg ...></svg></a>
+                <a href="#" aria-label="Instagram"><svg ...></svg></a>
+                <button class="mobile-menu-btn" aria-label="Toggle Navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="container text-center">
+                <h1 class="hero-title">CNC-FRÄSEN – VOLLAUTOMATISIERTE HERSTELLUNG KOMPLEXER WERKSTÜCKE</h1>
+                <p class="hero-subtitle">Unsere 16 CNC-Fräsmaschinen weisen sowohl bei Einzel- als auch Serienproduktionen eine gleichbleibend hohe Fertigungstiefe und effiziente Produktion auf.</p>
+                <a href="#kontakt" class="btn btn-primary">Jetzt Projekt anfragen</a>
+            </div>
+        </section>
+
+        <!-- Leistungen Section -->
+        <section id="leistungen" class="section-padding">
+            <div class="container">
+                <div class="split-layout">
+                    <!-- Image Gallery Placeholder -->
+                    <div class="image-gallery">
+                        <div class="main-image">
+                            <!-- Placeholder image with gray color -->
+                            <div style="background-color: var(--clr-medium-gray); height: 400px; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: var(--clr-dark-gray);">Maschinen-Bild</div>
+                        </div>
+                        <div class="thumbnails">
+                            <div style="background-color: var(--clr-light-gray); height: 80px; width: 23%; border-radius: 4px;"></div>
+                            <div style="background-color: var(--clr-light-gray); height: 80px; width: 23%; border-radius: 4px;"></div>
+                            <div style="background-color: var(--clr-light-gray); height: 80px; width: 23%; border-radius: 4px;"></div>
+                            <div style="background-color: var(--clr-light-gray); height: 80px; width: 23%; border-radius: 4px;"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Text Content -->
+                    <div class="content-text">
+                        <h3 class="border-bottom-title">Unsere CNC-Fräsmaschinen</h3>
+                        <p>Mit unseren 16 CNC-Fräsmaschinen der Marke DMG MORI verfügen wir über verschiedene hochleistungsfähige Fräsmaschinen sowie Bearbeitungszentren und sind in der Lage, auch Großproduktionen bei gleichbleibend hoher Qualität zu fertigen.</p>
+                        <ul class="custom-list dark-bullets mt-sm block-list">
+                            <li>Bearbeitung von Fertigungsteilen bis zu 3600 mm Länge</li>
+                            <li>10 Universal-Bearbeitungszentren mit 5-Achs-Simultanbearbeitung</li>
+                            <li>Universal-Bearbeitungszentrum mit maximal 5.000 kg Tischbeladung</li>
+                        </ul>
+                        <p class="mt-sm">Unsere modernen Bearbeitungszentren verfügen zudem über große Werkzeugspeicher mit bis zu 120 Werkzeugen. Dadurch können Rüstzeiten minimiert werden.</p>
+                        <a href="#produktion" class="btn btn-outline mt-sm">Maschinen & Werkstoffe</a>
+                    </div>
+                </div>
+
+                <!-- Features Grid -->
+                <div class="features-grid mt-lg">
+                    <div class="feature-card">
+                        <h4><span class="icon">✓</span> GERINGERE KOSTEN</h4>
+                        <p>Für das Herstellen und Bearbeiten von Werkstücken ist CNC-Fräsen eine der wirtschaftlichsten Methoden. Dank vollautomatischer Maschinen können selbst hohe Stückzahlen kostengünstig und effizient produziert werden.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4><span class="icon">⟨ ⟩</span> EINHALTUNG ENGER TOLERANZBEREICHE</h4>
+                        <p>Beim CNC-Fräsen werden durch die computergestützte Fertigung enge Maßtoleranzen eingehalten.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4><span class="icon">∞</span> HOHE GENAUIGKEIT UND WIEDERHOLBARKEIT</h4>
+                        <p>Die Fertigung von Werkstücken erfolgt beim CNC-Fräsen durch den Einsatz vom CAD-Programm. Der Herstellungsvorgang kann zudem beliebig oft wiederholt werden. So sind wir in der Lage auch große Stückzahlen mit enger Form-, Lage- und Maßtoleranz zu produzieren.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4><span class="icon">⚙</span> VIELFALT AN VERARBEITUNGSMATERIALIEN</h4>
+                        <p>Aus zerspanbaren Materialien wie Aluminium, Stahl oder Kupfer werden beim Fräsen hochwertige Werkstücke gefertigt.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metallveredelung Section (Hero-like) -->
+        <section class="section-padding text-center bg-light">
+            <div class="container">
+                <h2 class="hero-title uppercase" style="font-size: 2rem;">METALLVEREDELUNG UND OBERFLÄCHENBEHANDLUNG</h2>
+                <p class="max-w-900 mx-auto mt-sm mb-lg text-dark">Die Metallveredelung kommt in der Industrie aus den unterschiedlichsten Gründen zum Einsatz. Metalloberflächen werden durch dekorative Veredelungen optisch aufgewertet. Funktionelle Beschichtungen hingegen statten Bauteile und Werkstücke mit verbesserten oder gar neuen physikalischen oder chemischen Eigenschaften aus. Metalle werden so widerstandsfähiger gemacht oder erhalten eine verbesserte Leitfähigkeit. Damit sorgt die Veredelung nicht nur für eine bessere Funktionalität, sondern auch für eine längere Produktlebensdauer.</p>
+            </div>
+        </section>
+
+        <!-- Leistungen Im Überblick (Dark Section) -->
+        <section class="bg-dark text-white section-padding">
+            <div class="container max-w-900 mx-auto">
+                <h3 class="mb-sm text-white uppercase text-center-sm">UNSERE LEISTUNGEN IM ÜBERBLICK</h3>
+                <p class="text-light-gray mb-md">In Zusammenarbeit mit unseren Lieferanten bieten wir im Rahmen unserer Komplettlösungen die gesamte Prozesskette der Oberflächenbearbeitung an – ausgehend von individuellen Vorgaben. Dazu zählen beispielsweise:</p>
+                <ul class="custom-list light-bullets">
+                    <li>Galvanisieren, Phosphatieren, Eloxieren, Brünieren</li>
+                    <li>Anodisieren und Hartanodisieren</li>
+                    <li>Vernickeln (chemisch), Vergolden, Verzinken, Chromatieren</li>
+                    <li>Polieren und Elektropolieren, Schleifen und Gleitschleifen</li>
+                    <li>Gravieren, Bürsten, Glätten</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Methods Grid -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="methods-grid">
+                    <div class="method-card">
+                        <h4><span class="icon">⚙</span> TROWALISIEREN</h4>
+                        <p>Beim Trowalisieren handelt es sich um ein trennendes Verfahren zur Oberflächenbehandlung. Dabei werden Werkstücke in der Regel mit speziellen Schleifmitteln in eine Trommel gegeben, um einen Materialabtrag zu erreichen. Diese Technik nennt man auch Gleitschleifen oder Gleitspanen.</p>
+                    </div>
+                    <div class="method-card">
+                        <h4><span class="icon">⟲</span> CNC-SCHLEIFEN</h4>
+                        <p>Als spanendes Verfahren wird beim CNC-Schleifen überschüssiges Material abgetragen. Das computergestützte Schleifverfahren bietet im Vergleich zum manuellen Schleifen höchste Präzision und Genauigkeit.</p>
+                    </div>
+                    <div class="method-card">
+                        <h4><span class="icon">↻</span> RUNDSCHLEIFEN</h4>
+                        <p>Mithilfe des Rundschleifens können runde Werkstücke präzise und exakt geformt werden. Es bietet gegenüber dem klassischen Drehen den Vorteil, dass auch schwer zerspanbare Materialien bearbeitet und komplexere Oberflächenstrukturen erzeugt werden können.</p>
+                    </div>
+                </div>
+                
+                <div class="leistungsversprechen mt-xl">
+                    <h3 class="border-bottom-title inline-block">UNSER LEISTUNGSVERSPRECHEN</h3>
+                    <p class="mt-sm max-w-900">Gemeinsam mit unseren Lieferanten bieten wir eine Vielzahl von Veredelungsmöglichkeiten, die perfekt auf die Wünsche unserer Kunden zugeschnitten sind. Dabei überprüfen wir regelmäßig die Qualität und Zuverlässigkeit unserer langjährigen Lieferanten.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produktion Section (Timeline Style) -->
+        <section id="produktion" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">UNSERE PRODUKTION IN LÜNEBURG</h2>
+                <p class="text-center max-w-900 mx-auto mb-lg">Wir fertigen an unserem Standort in Lüneburg für unsere Kunden komplexe Bauteile aus den unterschiedlichsten Branchen.</p>
+                
+                <!-- Timeline Intro -->
+                <div class="timeline-intro mb-md">
+                    <h3 class="border-bottom-title inline-block">BAUGRUPPENMONTAGE UND -PRODUKTION</h3>
+                    <p class="mt-sm">Als starker Montagepartner mit weitreichendem Expertenwissen konzipieren und fertigen wir maßgeschneiderte Systeme und Baugruppen für unsere Kunden. Unser Team begleitet unsere Kunden von der ersten Idee bis zur Serienproduktion und verpackt diese bei Bedarf noch am selben Tag für den einwandfreien Versand. So sorgen wir für eine sichere und termingerechte Lieferung der Systeme und Baugruppen.</p>
+                </div>
+
+                <!-- Vertical Timeline / Steps Grid -->
+                <div class="steps-layout">
+                    <!-- Step 1 -->
+                    <div class="step-item left">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Allgemeiner Maschinenbau</h4>
+                            <p>Wir vereinen Fachkompetenz und moderne Technologie, um maßgeschneiderte Lösungen für den allgemeinen Maschinenbau zu entwickeln. Ob Einzelteilfertigung oder Serienproduktion, wir setzen Ihre Anforderungen mit höchster Präzision und Zuverlässigkeit um.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="step-item right">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Verpackungsindustrie</h4>
+                            <p>Unsere Expertise in der Verpackungsindustrie umfasst die Fertigung und Montage komplexer Baugruppen für Verpackungsmaschinen. Von der Formatierung bis zur Etikettierung bieten wir zuverlässige Lösungen, die effiziente Produktionsprozesse gewährleisten und hohen Qualitätsstandards entsprechen.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="step-item left">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Medizintechnik und Pharmaindustrie</h4>
+                            <p>Höchste Qualitäts- und Hygienestandards sind in der Medizintechnik und Pharmaindustrie unerlässlich. Mit unserer Erfahrung in der Herstellung von präzisen und reinen Komponenten unterstützen wir Sie zuverlässig bei der Entwicklung Ihrer Produkte.</p>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="step-item right">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Nahrungsmittel</h4>
+                            <p>Wir bieten maßgeschneiderte Lösungen für die Lebensmittelindustrie, die strengsten Hygieneanforderungen gerecht werden. Von der Konstruktion bis zur Fertigung unterstützen wir Sie bei der Umsetzung Ihrer Anlagen und Maschinen, um eine sichere Lebensmittelproduktion zu gewährleisten.</p>
+                        </div>
+                    </div>
+                    <!-- Step 5 -->
+                    <div class="step-item left">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h4>Luftfahrt</h4>
+                            <p>In der Luftfahrtindustrie sind maximale Zuverlässigkeit und Gewichtsreduzierung entscheidend. Wir fertigen hochpräzise Komponenten und Baugruppen, die den strengen Anforderungen der Luftfahrt gerecht werden, um eine sichere und effiziente Fortbewegung sicherzustellen.</p>
+                        </div>
+                    </div>
+                    <!-- Step 6 -->
+                    <div class="step-item right">
+                        <div class="step-number">6</div>
+                        <div class="step-content">
+                            <h4>Sondermaschinenbau</h4>
+                            <p>Für individuelle Anforderungen im Sondermaschinenbau bieten wir maßgeschneiderte Lösungen von der Konzeption bis zur Inbetriebnahme. Mit unserem interdisziplinären Team setzen wir auch außergewöhnliche Projekte erfolgreich um.</p>
+                        </div>
+                    </div>
+                    <!-- Step 7 -->
+                    <div class="step-item left">
+                        <div class="step-number">7</div>
+                        <div class="step-content">
+                            <h4>Halbleitertechnik</h4>
+                            <p>Präzision auf dem Mikrometerlevel ist in der Halbleitertechnik von größter Bedeutung. Wir unterstützen Sie bei der Herstellung hochkomplexer Komponenten für die Halbleiterindustrie und gewährleisten dabei höchste Qualitäts- und Reinraumstandards.</p>
+                        </div>
+                    </div>
+                    <!-- Step 8 -->
+                    <div class="step-item right">
+                        <div class="step-number">8</div>
+                        <div class="step-content">
+                            <h4>Transportwesen</h4>
+                            <p>Wir fertigen robuste Komponenten und Baugruppen für das Transportwesen, die den extremen Belastungen standhalten. Von maßgefertigten Vorrichtungen bis hin zu schweren Bauteilen, bieten wir verlässliche Lösungen für eine sichere und effiziente Logistik.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Karriere Section (Benefits) -->
+        <section id="karriere" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">KARRIERE BEI HÜBNER</h2>
+                
+                <div class="max-w-900 mx-auto">
+                    <h3 class="text-center mb-md border-bottom-title inline-block mx-auto d-flex justify-content-center w-max">UNSERE MITARBEITER-BENEFITS</h3>
+                    
+                    <div class="benefits-list mt-lg">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-text">
+                                <strong>FAMILIENWERTE UND ZUSAMMENHALT</strong>
+                                <p>Hübner ist familiärer Familienbetrieb mit flachen Hierarchien und kurzen Entscheidungswegen.</p>
+                                <p>Wir verbringen ungern zu viel Zeit im Meeting, sondern packen lieber an.</p>
+                                <p>Ein unkompliziertes Arbeitsumfeld, das es ermöglicht, Projekte agil und schnell umzusetzen.</p>
+                                <p>Jeder Einzelne wird wertgeschätzt und einbezogen – unbürokratische Entscheidungswege gehören für uns zum Firmenethos.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-text">
+                                <strong>SICHERER ARBEITSVERTRAG UND FAIRE VERGÜTUNG</strong>
+                                <p>Auf uns kannst du dich verlassen! Ein unbefristeter Arbeitsvertrag ist für uns in der jetzigen Zeit selbsterklärend.</p>
+                                <p>Wir honorieren gute Arbeit und sind stolz darauf, faire Gehälter nach Qualifikation und Leistung zu zahlen.</p>
+                                <p>Urlaubs- und Weihnachtsgeld & Anwesenheitsprämien.</p>
+                                <p>Vermögenswirksame Leistungen.</p>
+                                <p>Beteiligung an der Betrieblichen Altersversorgung.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-text">
+                                <strong>GUTES BETRIEBSKLIMA</strong>
+                                <p>Ein positives, familiäres Arbeitsumfeld ist uns sehr wichtig.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-text">
+                                <strong>ANGEBOTE ZUR GESUNDHEITSFÖRDERUNG</strong>
+                                <p>Aktionen und Angebote im Bereich Gesundheit zur Förderung des Wohlbefindens im Team.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-text">
+                                <strong>VERGÜNSTIGTES MITTAGSESSEN / GETRÄNKE</strong>
+                                <p>Kantine im Haus, in der täglich frisch gekocht wird.</p>
+                                <p>Getränke wie Wasser und Kaffee stehen kostenlos zur Verfügung.</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✓</div>
+                            <div class="benefit-text">
+                                <strong>MODERNE ARBEITSPLÄTZE</strong>
+                                <p>Unsere Büros und Werkstätten sind mit modernster Hard- und Software ausgestattet.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unternehmen Section -->
+        <section id="unternehmen" class="section-padding">
+            <div class="container">
+                <div class="split-layout align-items-center">
+                    <div class="content-text pr-md">
+                        <h2 class="section-title text-left">ÜBER HÜBNER CNC</h2>
+                        <h3 class="border-bottom-title">Präzision aus Leidenschaft</h3>
+                        <p class="mt-sm">Seit unserer Gründung legen wir größten Wert auf Qualität, Zuverlässigkeit und technologische Innovation. Als familiengeführtes Unternehmen in Lüneburg haben wir uns auf die vollautomatisierte Herstellung komplexer Werkstücke spezialisiert.</p>
+                        <p>Unser hochqualifiziertes Team arbeitet mit modernsten CNC-Maschinen, um den anspruchsvollen Anforderungen unserer Kunden aus den unterschiedlichsten Industriezweigen gerecht zu werden.</p>
+                        <div class="stats-grid mt-md">
+                            <div class="stat-item">
+                                <span class="stat-number">16</span>
+                                <span class="stat-label">CNC-Maschinen</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5.000kg</span>
+                                <span class="stat-label">Max. Stückgewicht</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">3.600mm</span>
+                                <span class="stat-label">Max. Werkstücklänge</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Image Placeholder -->
+                    <div class="image-gallery">
+                        <div style="background-color: var(--clr-medium-gray); height: 450px; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: var(--clr-dark-gray);">Firmengebäude / Team-Bild</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontakt Section -->
+        <section id="kontakt" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">KONTAKT</h2>
+                
+                <div class="contact-wrapper mt-lg max-w-900 mx-auto">
+                    
+                    <!-- Direct Contact Person (CTA Enhancement) -->
+                    <div class="contact-person-card mb-lg shadow-sm bg-white rounded p-md d-flex align-items-center flex-wrap gap-md">
+                        <div class="person-image" style="width: 120px; height: 120px; border-radius: 50%; background-color: var(--clr-medium-gray); flex-shrink: 0; display:flex; align-items:center; justify-content:center;">
+                            <span style="color:var(--clr-dark-gray); font-size:0.8rem;">Bild Max M.</span>
+                        </div>
+                        <div class="person-details">
+                            <h3 class="mb-xs text-primary" style="font-size: 1.4rem;">Max Mustermann</h3>
+                            <p class="mb-sm text-dark font-weight-bold" style="font-weight:600;">Projektleitung & Technischer Vertrieb</p>
+                            <p class="mb-xs">Ich berate Sie gerne persönlich zu Ihrem Projekt und erstelle Ihnen ein unverbindliches Angebot.</p>
+                            <div class="d-flex gap-sm flex-wrap mt-sm">
+                                <a href="tel:+494131247490" class="btn btn-outline" style="padding: 0.5rem 1rem;">&#128222; 04131 24749-0</a>
+                                <a href="mailto:m.mustermann@huebner-cnc.de" class="btn btn-primary" style="padding: 0.5rem 1rem;">&#9993; E-Mail schreiben</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="split-layout">
+                        <!-- Contact Info -->
+                        <div class="contact-info flex-1">
+                            <h3 class="border-bottom-title mb-md">Was können wir für Sie tun?</h3>
+                            <p class="mb-md">Wir freuen uns auf Ihre Nachricht oder Ihren Anruf!</p>
+                            
+                            <div class="mb-md">
+                                <h4 class="mb-xs">Kontaktangaben</h4>
+                                <ul style="line-height:1.8;">
+                                    <li><strong>E-Mail:</strong> <a href="mailto:info@huebner-cnc.de">info@huebner-cnc.de</a></li>
+                                    <li><strong>Telefon:</strong> <a href="tel:+494131247490">04131 24749-0</a></li>
+                                    <li><strong>Adresse:</strong> Musterstraße 1, 21339 Lüneburg</li>
+                                </ul>
+                            </div>
+
+                            <div class="mb-md">
+                                <h4 class="mb-xs border-bottom-title inline-block">Unsere Öffnungszeiten</h4>
+                                <ul style="line-height:1.8; margin-top:0.5rem;">
+                                    <li>Montag - Donnerstag: 06:00 Uhr bis 14:30 Uhr</li>
+                                    <li>Freitags: 06:00 Uhr bis 12:30 Uhr</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Contact Form -->
+                        <div class="contact-form flex-1">
+                            <h3 class="border-bottom-title mb-md">Kontaktformular</h3>
+                            <form action="#" method="POST" class="custom-form">
+                                <div class="form-group">
+                                    <label for="firma">Firma *</label>
+                                    <input type="text" id="firma" name="firma" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="name">Name *</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="d-flex gap-sm responsive-flex">
+                                    <div class="form-group flex-1">
+                                        <label for="email">E-Mail *</label>
+                                        <input type="email" id="email" name="email" required>
+                                    </div>
+                                    <div class="form-group flex-1">
+                                        <label for="telefon">Telefon</label>
+                                        <input type="tel" id="telefon" name="telefon">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="anfrage">Ihre Anfrage *</label>
+                                    <textarea id="anfrage" name="anfrage" rows="5" required></textarea>
+                                </div>
+                                <div class="form-group checkbox-group">
+                                    <input type="checkbox" id="datenschutz" name="datenschutz" required>
+                                    <label for="datenschutz">Ich stimme den Bedingungen zu, die in der <a href="#" style="color:var(--clr-primary); text-decoration:underline;">Datenschutzrichtlinie</a> dargelegt sind *</label>
+                                </div>
+                                <button type="submit" class="btn btn-primary mt-sm" style="width:100%;">Jetzt Daten absenden</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer bg-dark text-white pt-xl pb-md">
+            <div class="container">
+                <div class="split-layout footer-grid">
+                    <div class="footer-col">
+                        <h4 class="mb-sm uppercase text-white">Hübner CNC</h4>
+                        <p class="text-light-gray" style="font-size:0.9rem;">Hübner CNC-Drehen · Fräsen · Feinblech GmbH<br>Ihr Partner für komplexe Zerspanung und Veredelung seit 1980.</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="mb-sm uppercase text-white">Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Startseite</a></li>
+                            <li><a href="#leistungen">Leistungen</a></li>
+                            <li><a href="#produktion">Produktion</a></li>
+                            <li><a href="#unternehmen">Unternehmen</a></li>
+                            <li><a href="#karriere">Karriere</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="mb-sm uppercase text-white">Rechtliches</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Impressum</a></li>
+                            <li><a href="#">Datenschutz</a></li>
+                            <li><a href="#">AGB</a></li>
+                            <li><a href="#">Cookie-Einstellungen</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom mt-lg pt-sm text-center border-top-gray">
+                    <p class="text-light-gray" style="font-size:0.8rem;">&copy; Copyright 2026 - Werner Hübner GmbH</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scripts -->
+    <script>
+document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    const links = document.querySelectorAll('.nav-links a');
+    const header = document.getElementById('header');
+
+    // Mobile Menu Toggle
+    if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+            mobileMenuBtn.classList.toggle('active');
+        });
+    }
+
+    // Close mobile menu on link click
+    links.forEach(link => {
+        link.addEventListener('click', () => {
+            if (navLinks.classList.contains('show')) {
+                navLinks.classList.remove('show');
+                mobileMenuBtn.classList.remove('active');
+            }
+        });
+    });
+
+    // Sticky Header Shrink on Scroll
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+            header.querySelector('.navbar').style.height = '70px';
+        } else {
+            header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.05)';
+            header.querySelector('.navbar').style.height = '80px';
+        }
+    });
+
+    // Update active link on scroll
+    const sections = document.querySelectorAll('section');
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if (scrollY >= (sectionTop - 150)) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        links.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href').includes(current) && current !== '') {
+                link.classList.add('active');
+            }
+        });
+    });
+
+});
+
+</script>
+</body>
+</html>
